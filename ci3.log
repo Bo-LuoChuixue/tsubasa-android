@@ -1,0 +1,650 @@
+﻿2026-12-27T03:18:57.2865850Z Current runner version: '2.338.2'
+2026-12-27T03:18:57.2891413Z ##[group]Runner Image Provisioner
+2026-12-27T03:18:57.2892236Z Hosted Compute Agent
+2026-12-27T03:18:57.2893439Z Version: 20261207.648
+2026-12-27T03:18:57.2894085Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-27T03:18:57.2894908Z Build Date: 2026-12-07T12:11:09Z
+2026-12-27T03:18:57.2895622Z Worker ID: {7923cba2-cb1a-4a10-a2b2-5b8e4db94725}
+2026-12-27T03:18:57.2896363Z Region: centralus
+2026-12-27T03:18:57.2896984Z Cloud: Azure
+2026-12-27T03:18:57.2897731Z ##[endgroup]
+2026-12-27T03:18:57.2899642Z ##[group]Operating System
+2026-12-27T03:18:57.2900310Z Ubuntu
+2026-12-27T03:18:57.2900821Z 26.04.1
+2026-12-27T03:18:57.2901404Z LTS
+2026-12-27T03:18:57.2901926Z ##[endgroup]
+2026-12-27T03:18:57.2902974Z ##[group]Runner Image
+2026-12-27T03:18:57.2903744Z Image: ubuntu-26.04
+2026-12-27T03:18:57.2904353Z Version: 20261214.36.1
+2026-12-27T03:18:57.2905724Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-27T03:18:57.2907902Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-27T03:18:57.2909075Z ##[endgroup]
+2026-12-27T03:18:57.2910274Z ##[group]GITHUB_TOKEN Permissions
+2026-12-27T03:18:57.2914045Z Contents: write
+2026-12-27T03:18:57.2914765Z Metadata: read
+2026-12-27T03:18:57.2915520Z ##[endgroup]
+2026-12-27T03:18:57.2919284Z Secret source: Actions
+2026-12-27T03:18:57.2920407Z Cache mode: write
+2026-12-27T03:18:57.2921558Z Prepare workflow directory
+2026-12-27T03:18:57.3387632Z Prepare all required actions
+2026-12-27T03:18:57.3491482Z Getting action download info
+2026-12-27T03:18:57.7033586Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-27T03:18:57.8241188Z Download action repository 'actions/setup-go@v5' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-12-27T03:18:58.2230644Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+2026-12-27T03:18:58.6251591Z Download action repository 'gradle/actions@v4' (SHA:ed408507eac070d1f99cc633dbcf757c94c7933a)
+2026-12-27T03:18:59.2834527Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-27T03:18:59.3713449Z Download action repository 'softprops/action-gh-release@v2' (SHA:3bb12739c298aeb8a4eeaf626c5b8d85266b0e65)
+2026-12-27T03:18:59.8134190Z Complete job name: build
+2026-12-27T03:18:59.9304511Z ##[group]Run actions/checkout@v4
+2026-12-27T03:18:59.9305906Z with:
+2026-12-27T03:18:59.9306829Z   repository: Bo-LuoChuixue/tsubasa-android
+2026-12-27T03:18:59.9315920Z   token: ***
+2026-12-27T03:18:59.9316773Z   ssh-strict: true
+2026-12-27T03:18:59.9317760Z   ssh-user: git
+2026-12-27T03:18:59.9318661Z   persist-credentials: true
+2026-12-27T03:18:59.9319646Z   clean: true
+2026-12-27T03:18:59.9320560Z   sparse-checkout-cone-mode: true
+2026-12-27T03:18:59.9321605Z   fetch-depth: 1
+2026-12-27T03:18:59.9322461Z   fetch-tags: false
+2026-12-27T03:18:59.9323380Z   show-progress: true
+2026-12-27T03:18:59.9324269Z   lfs: false
+2026-12-27T03:18:59.9325088Z   submodules: false
+2026-12-27T03:18:59.9326003Z   set-safe-directory: true
+2026-12-27T03:18:59.9327120Z   allow-unsafe-pr-checkout: false
+2026-12-27T03:18:59.9328426Z env:
+2026-12-27T03:18:59.9329245Z   TSUBASA_VERSION: 312.25
+2026-12-27T03:18:59.9330408Z   TSUBASA_REPO: https://github.com/AFK-in-RL/tsubasa.git
+2026-12-27T03:18:59.9331718Z ##[endgroup]
+2026-12-27T03:19:00.0433441Z Syncing repository: Bo-LuoChuixue/tsubasa-android
+2026-12-27T03:19:00.0438253Z ##[group]Getting Git version info
+2026-12-27T03:19:00.0440916Z Working directory is '/home/runner/work/tsubasa-android/tsubasa-android'
+2026-12-27T03:19:00.0444387Z [command]/usr/bin/git version
+2026-12-27T03:19:00.0479332Z git version 2.56.1
+2026-12-27T03:19:00.0502086Z ##[endgroup]
+2026-12-27T03:19:00.0519655Z Temporarily overriding HOME='/home/runner/work/_temp/586ae073-c2db-4c36-bf7d-d35f5004a0ad' before making global git config changes
+2026-12-27T03:19:00.0525017Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T03:19:00.0529526Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/tsubasa-android/tsubasa-android
+2026-12-27T03:19:00.0610831Z Deleting the contents of '/home/runner/work/tsubasa-android/tsubasa-android'
+2026-12-27T03:19:00.0615334Z ##[group]Initializing the repository
+2026-12-27T03:19:00.0619605Z [command]/usr/bin/git init /home/runner/work/tsubasa-android/tsubasa-android
+2026-12-27T03:19:00.0759892Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-27T03:19:00.0769163Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-27T03:19:00.0772666Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-27T03:19:00.0775720Z hint: call:
+2026-12-27T03:19:00.0777356Z hint:
+2026-12-27T03:19:00.0779219Z hint: 	git config --global init.defaultBranch <name>
+2026-12-27T03:19:00.0782235Z hint:
+2026-12-27T03:19:00.0784993Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-27T03:19:00.0788602Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-27T03:19:00.0791304Z hint:
+2026-12-27T03:19:00.0792741Z hint: 	git branch -m <name>
+2026-12-27T03:19:00.0793979Z hint:
+2026-12-27T03:19:00.0795573Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-27T03:19:00.0805620Z Initialized empty Git repository in /home/runner/work/tsubasa-android/tsubasa-android/.git/
+2026-12-27T03:19:00.0812145Z [command]/usr/bin/git remote add origin https://github.com/Bo-LuoChuixue/tsubasa-android
+2026-12-27T03:19:00.0859346Z ##[endgroup]
+2026-12-27T03:19:00.0862297Z ##[group]Disabling automatic garbage collection
+2026-12-27T03:19:00.0864935Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-27T03:19:00.0908011Z ##[endgroup]
+2026-12-27T03:19:00.0910902Z ##[group]Setting up auth
+2026-12-27T03:19:00.0920574Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T03:19:00.0968310Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T03:19:00.1462985Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T03:19:00.1502893Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T03:19:00.1776827Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T03:19:00.1815020Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T03:19:00.2089387Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-27T03:19:00.2131578Z ##[endgroup]
+2026-12-27T03:19:00.2133180Z ##[group]Fetching the repository
+2026-12-27T03:19:00.2142097Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +68eae8d95e8570a5703702a54ee8557edf86ed49:refs/remotes/origin/main
+2026-12-27T03:19:00.5052863Z From https://github.com/Bo-LuoChuixue/tsubasa-android
+2026-12-27T03:19:00.5055772Z  * [new ref]         68eae8d95e8570a5703702a54ee8557edf86ed49 -> origin/main
+2026-12-27T03:19:00.5062169Z ##[endgroup]
+2026-12-27T03:19:00.5064720Z ##[group]Determining the checkout info
+2026-12-27T03:19:00.5067313Z ##[endgroup]
+2026-12-27T03:19:00.5069212Z [command]/usr/bin/git sparse-checkout disable
+2026-12-27T03:19:00.5379861Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-27T03:19:00.5419218Z ##[group]Checking out the ref
+2026-12-27T03:19:00.5424712Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-27T03:19:00.5575593Z Switched to a new branch 'main'
+2026-12-27T03:19:00.5585509Z branch 'main' set up to track 'origin/main'.
+2026-12-27T03:19:00.5591286Z ##[endgroup]
+2026-12-27T03:19:00.5646155Z [command]/usr/bin/git log -1 --format=%H
+2026-12-27T03:19:00.5675125Z 68eae8d95e8570a5703702a54ee8557edf86ed49
+2026-12-27T03:19:00.6019807Z ##[group]Run git clone --depth 1 --branch "v${TSUBASA_VERSION}" "${TSUBASA_REPO}" tsubasa-src
+2026-12-27T03:19:00.6023106Z [36;1mgit clone --depth 1 --branch "v${TSUBASA_VERSION}" "${TSUBASA_REPO}" tsubasa-src[0m
+2026-12-27T03:19:00.6025366Z [36;1mbash scripts/apply-engine.sh tsubasa-src[0m
+2026-12-27T03:19:00.6080942Z shell: /usr/bin/bash -e {0}
+2026-12-27T03:19:00.6081977Z env:
+2026-12-27T03:19:00.6082788Z   TSUBASA_VERSION: 312.25
+2026-12-27T03:19:00.6084032Z   TSUBASA_REPO: https://github.com/AFK-in-RL/tsubasa.git
+2026-12-27T03:19:00.6086008Z ##[endgroup]
+2026-12-27T03:19:00.6468679Z Cloning into 'tsubasa-src'...
+2026-12-27T03:19:01.2684382Z warning: refs/tags/v312.25 1a2850d00345d6e2cc795915d1a4d181b5f1c8af is not a commit!
+2026-12-27T03:19:01.2688638Z Note: switching to 'e70cc8cae3f5331a33a66655921a1a15265d5053'.
+2026-12-27T03:19:01.2689141Z 
+2026-12-27T03:19:01.2689527Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-27T03:19:01.2690473Z changes and commit them, and you can discard any commits you make in this
+2026-12-27T03:19:01.2691324Z state without impacting any branches by switching back to a branch.
+2026-12-27T03:19:01.2691827Z 
+2026-12-27T03:19:01.2692157Z If you want to create a new branch to retain commits you create, you may
+2026-12-27T03:19:01.2692951Z do so (now or later) by using -c with the switch command. Example:
+2026-12-27T03:19:01.2693432Z 
+2026-12-27T03:19:01.2693620Z   git switch -c <new-branch-name>
+2026-12-27T03:19:01.2693931Z 
+2026-12-27T03:19:01.2694112Z Or undo this operation with:
+2026-12-27T03:19:01.2694447Z 
+2026-12-27T03:19:01.2694614Z   git switch -
+2026-12-27T03:19:01.2694854Z 
+2026-12-27T03:19:01.2695247Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-27T03:19:01.2695807Z 
+2026-12-27T03:19:01.3145305Z engine patches applied to tsubasa-src
+2026-12-27T03:19:01.3244280Z ##[group]Run actions/setup-go@v5
+2026-12-27T03:19:01.3244615Z with:
+2026-12-27T03:19:01.3244820Z   go-version: 1.27.5
+2026-12-27T03:19:01.3245047Z   check-latest: false
+2026-12-27T03:19:01.3247884Z   token: ***
+2026-12-27T03:19:01.3248108Z   cache: true
+2026-12-27T03:19:01.3248305Z env:
+2026-12-27T03:19:01.3248497Z   TSUBASA_VERSION: 312.25
+2026-12-27T03:19:01.3248820Z   TSUBASA_REPO: https://github.com/AFK-in-RL/tsubasa.git
+2026-12-27T03:19:01.3249163Z ##[endgroup]
+2026-12-27T03:19:01.4605607Z Setup go version spec 1.27.5
+2026-12-27T03:19:01.4716822Z Found in cache @ /opt/hostedtoolcache/go/1.27.5/x64
+2026-12-27T03:19:01.4718865Z (node:2423) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-27T03:19:01.4720321Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-27T03:19:01.4723335Z Added go to the path
+2026-12-27T03:19:01.4727734Z Successfully set up Go version 1.27.5
+2026-12-27T03:19:01.9106658Z [command]/opt/hostedtoolcache/go/1.27.5/x64/bin/go env GOMODCACHE
+2026-12-27T03:19:01.9149154Z [command]/opt/hostedtoolcache/go/1.27.5/x64/bin/go env GOCACHE
+2026-12-27T03:19:01.9189484Z /home/runner/go/pkg/mod
+2026-12-27T03:19:01.9254882Z /home/runner/.cache/go-build
+2026-12-27T03:19:01.9285117Z ##[warning]Restore cache failed: Dependencies file is not found in /home/runner/work/tsubasa-android/tsubasa-android. Supported file pattern: go.sum
+2026-12-27T03:19:01.9311978Z go version go1.27.5 linux/amd64
+2026-12-27T03:19:01.9312222Z 
+2026-12-27T03:19:01.9312711Z ##[group]go env
+2026-12-27T03:19:02.4609547Z AR='ar'
+2026-12-27T03:19:02.4609838Z CC='gcc'
+2026-12-27T03:19:02.4610067Z CGO_CFLAGS='-O2 -g'
+2026-12-27T03:19:02.4610315Z CGO_CPPFLAGS=''
+2026-12-27T03:19:02.4610549Z CGO_CXXFLAGS='-O2 -g'
+2026-12-27T03:19:02.4611144Z CGO_ENABLED='1'
+2026-12-27T03:19:02.4611368Z CGO_FFLAGS='-O2 -g'
+2026-12-27T03:19:02.4611595Z CGO_LDFLAGS='-O2 -g'
+2026-12-27T03:19:02.4611812Z CXX='g++'
+2026-12-27T03:19:02.4612031Z GCCGO='gccgo'
+2026-12-27T03:19:02.4612239Z GO111MODULE=''
+2026-12-27T03:19:02.4612439Z GOAMD64='v1'
+2026-12-27T03:19:02.4612637Z GOARCH='amd64'
+2026-12-27T03:19:02.4612836Z GOAUTH='netrc'
+2026-12-27T03:19:02.4613063Z GOBIN='/home/runner/go/bin'
+2026-12-27T03:19:02.4613370Z GOCACHE='/home/runner/.cache/go-build'
+2026-12-27T03:19:02.4613678Z GOCACHEPROG=''
+2026-12-27T03:19:02.4613909Z GODEBUG=''
+2026-12-27T03:19:02.4614788Z GOENV='/home/runner/.config/go/env'
+2026-12-27T03:19:02.4615242Z GOEXE=''
+2026-12-27T03:19:02.4615607Z GOEXPERIMENT=''
+2026-12-27T03:19:02.4615981Z GOFIPS140='off'
+2026-12-27T03:19:02.4616313Z GOFLAGS=''
+2026-12-27T03:19:02.4617571Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build2156564826=/tmp/go-build -gno-record-gcc-switches'
+2026-12-27T03:19:02.4618818Z GOHOSTARCH='amd64'
+2026-12-27T03:19:02.4619043Z GOHOSTOS='linux'
+2026-12-27T03:19:02.4619247Z GOINSECURE=''
+2026-12-27T03:19:02.4619475Z GOMOD='/dev/null'
+2026-12-27T03:19:02.4619726Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-12-27T03:19:02.4620165Z GONOPROXY=''
+2026-12-27T03:19:02.4620411Z GONOSUMDB=''
+2026-12-27T03:19:02.4620601Z GOOS='linux'
+2026-12-27T03:19:02.4620807Z GOPACKAGESDRIVER=''
+2026-12-27T03:19:02.4621106Z GOPATH='/home/runner/go'
+2026-12-27T03:19:02.4621336Z GOPRIVATE=''
+2026-12-27T03:19:02.4621642Z GOPROXY='https://proxy.golang.org,direct'
+2026-12-27T03:19:02.4622031Z GOROOT='/opt/hostedtoolcache/go/1.27.5/x64'
+2026-12-27T03:19:02.4622363Z GOSUMDB='sum.golang.org'
+2026-12-27T03:19:02.4622628Z GOTELEMETRY='local'
+2026-12-27T03:19:02.4622922Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-12-27T03:19:02.4623230Z GOTMPDIR=''
+2026-12-27T03:19:02.4623453Z GOTOOLCHAIN='auto'
+2026-12-27T03:19:02.4623788Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.5/x64/pkg/tool/linux_amd64'
+2026-12-27T03:19:02.4624150Z GOVCS=''
+2026-12-27T03:19:02.4624369Z GOVERSION='go1.27.5'
+2026-12-27T03:19:02.4624578Z GOWORK=''
+2026-12-27T03:19:02.4624873Z PKG_CONFIG='pkg-config'
+2026-12-27T03:19:02.4625281Z 
+2026-12-27T03:19:02.4625798Z ##[endgroup]
+2026-12-27T03:19:02.4886174Z ##[group]Run actions/setup-java@v4
+2026-12-27T03:19:02.4886483Z with:
+2026-12-27T03:19:02.4886684Z   distribution: temurin
+2026-12-27T03:19:02.4886912Z   java-version: 17
+2026-12-27T03:19:02.4887398Z   java-package: jdk
+2026-12-27T03:19:02.4887620Z   check-latest: false
+2026-12-27T03:19:02.4887836Z   server-id: github
+2026-12-27T03:19:02.4888050Z   server-username: GITHUB_ACTOR
+2026-12-27T03:19:02.4888315Z   server-password: GITHUB_TOKEN
+2026-12-27T03:19:02.4888572Z   overwrite-settings: true
+2026-12-27T03:19:02.4888802Z   job-status: success
+2026-12-27T03:19:02.4891254Z   token: ***
+2026-12-27T03:19:02.4891452Z env:
+2026-12-27T03:19:02.4891640Z   TSUBASA_VERSION: 312.25
+2026-12-27T03:19:02.4891941Z   TSUBASA_REPO: https://github.com/AFK-in-RL/tsubasa.git
+2026-12-27T03:19:02.4892271Z ##[endgroup]
+2026-12-27T03:19:02.6592341Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+2026-12-27T03:19:02.6595692Z ##[group]Installed distributions
+2026-12-27T03:19:02.6657425Z Resolved Java 17.0.21+2 from tool-cache
+2026-12-27T03:19:02.6657979Z Setting Java 17.0.21+2 as the default
+2026-12-27T03:19:02.6667651Z (node:2487) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-27T03:19:02.6668381Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-27T03:19:02.6671880Z Creating toolchains.xml for JDK version 17 from temurin
+2026-12-27T03:19:02.6748590Z Writing to /home/runner/.m2/toolchains.xml
+2026-12-27T03:19:02.6749115Z 
+2026-12-27T03:19:02.6749383Z Java configuration:
+2026-12-27T03:19:02.6749916Z   Distribution: temurin
+2026-12-27T03:19:02.6750397Z   Version: 17.0.21+2
+2026-12-27T03:19:02.6751524Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-27T03:19:02.6752057Z 
+2026-12-27T03:19:02.6752584Z ##[endgroup]
+2026-12-27T03:19:02.6765422Z Creating settings.xml with server-id: github
+2026-12-27T03:19:02.6799137Z Writing to /home/runner/.m2/settings.xml
+2026-12-27T03:19:02.6931492Z ##[group]Run yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+2026-12-27T03:19:02.6932243Z [36;1myes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true[0m
+2026-12-27T03:19:02.6932783Z [36;1m"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \[0m
+2026-12-27T03:19:02.6933230Z [36;1m  "platforms;android-34" "build-tools;34.0.0" "ndk;26.3.11579264"[0m
+2026-12-27T03:19:02.6933747Z [36;1mecho "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/26.3.11579264" >> "$GITHUB_ENV"[0m
+2026-12-27T03:19:02.6970132Z shell: /usr/bin/bash -e {0}
+2026-12-27T03:19:02.6970393Z env:
+2026-12-27T03:19:02.6970591Z   TSUBASA_VERSION: 312.25
+2026-12-27T03:19:02.6970938Z   TSUBASA_REPO: https://github.com/AFK-in-RL/tsubasa.git
+2026-12-27T03:19:02.6971386Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-27T03:19:02.6971873Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-27T03:19:02.6972291Z ##[endgroup]
+2026-12-27T03:19:08.3805444Z yes: standard output: Broken pipe
+2026-12-27T03:19:09.3156442Z Loading package information...                                                  
+2026-12-27T03:19:09.4138671Z Loading local repository...                                                     
+2026-12-27T03:19:09.4149601Z [                                       ] 3% Loading local repository...        
+2026-12-27T03:19:09.4234110Z [                                       ] 3% Fetch remote repository...         
+2026-12-27T03:19:09.7779225Z [=                                      ] 3% Fetch remote repository...         
+2026-12-27T03:19:09.9421493Z [=                                      ] 4% Fetch remote repository...         
+2026-12-27T03:19:09.9637527Z [=                                      ] 5% Fetch remote repository...         
+2026-12-27T03:19:09.9923405Z [==                                     ] 5% Fetch remote repository...         
+2026-12-27T03:19:10.0590988Z [==                                     ] 6% Fetch remote repository...         
+2026-12-27T03:19:10.1258427Z [==                                     ] 7% Fetch remote repository...         
+2026-12-27T03:19:10.1259688Z [==                                     ] 7% Computing updates...               
+2026-12-27T03:19:10.1467466Z [===                                    ] 8% Computing updates...               
+2026-12-27T03:19:10.1606720Z [===                                    ] 10% Computing updates...              
+2026-12-27T03:19:10.6119297Z [===                                    ] 10% Installing NDK (Side by side) 26.3
+2026-12-27T03:19:10.8878084Z [===                                    ] 10% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:11.1729399Z [====                                   ] 10% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:11.4995643Z [====                                   ] 11% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:11.7048306Z [====                                   ] 12% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:11.8683236Z [=====                                  ] 13% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:12.0335392Z [=====                                  ] 14% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:12.1286096Z [=====                                  ] 15% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:12.2070414Z [======                                 ] 15% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:12.3577781Z [======                                 ] 16% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:12.5684133Z [======                                 ] 17% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:12.7064090Z [=======                                ] 18% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:12.9029229Z [=======                                ] 19% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:13.0106004Z [=======                                ] 20% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:13.1205901Z [========                               ] 20% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:13.3619926Z [========                               ] 21% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:13.5335735Z [========                               ] 22% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:13.6660794Z [=========                              ] 23% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:13.8918095Z [=========                              ] 24% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:14.0367222Z [=========                              ] 25% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:14.1003957Z [==========                             ] 25% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:14.2966605Z [==========                             ] 26% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:14.4641207Z [==========                             ] 27% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:14.6656133Z [===========                            ] 28% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:14.8348785Z [===========                            ] 29% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:14.9094079Z [===========                            ] 30% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:15.0283290Z [============                           ] 30% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:15.2048354Z [============                           ] 31% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:15.3912993Z [============                           ] 32% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:15.3922286Z [============                           ] 33% Downloading android-ndk-r26d-linux
+2026-12-27T03:19:15.8738152Z [============                           ] 33% Unzipping...                      
+2026-12-27T03:19:15.8739379Z [============                           ] 33% Unzipping... android-ndk-r26d/    
+2026-12-27T03:19:15.8757331Z [============                           ] 33% Unzipping... android-ndk-r26d/CHAN
+2026-12-27T03:19:15.8787760Z [=============                          ] 33% Unzipping... android-ndk-r26d/CHAN
+2026-12-27T03:19:15.8814382Z [=============                          ] 33% Unzipping... android-ndk-r26d/wrap
+2026-12-27T03:19:15.9692050Z [=============                          ] 33% Unzipping... android-ndk-r26d/preb
+2026-12-27T03:19:15.9973063Z [=============                          ] 33% Unzipping... android-ndk-r26d/buil
+2026-12-27T03:19:16.0000200Z [=============                          ] 33% Unzipping... android-ndk-r26d/NOTI
+2026-12-27T03:19:16.0003387Z [=============                          ] 33% Unzipping... android-ndk-r26d/ndk-
+2026-12-27T03:19:16.0049012Z [=============                          ] 33% Unzipping... android-ndk-r26d/NOTI
+2026-12-27T03:19:16.0061175Z [=============                          ] 33% Unzipping... android-ndk-r26d/meta
+2026-12-27T03:19:16.0066817Z [=============                          ] 33% Unzipping... android-ndk-r26d/ndk-
+2026-12-27T03:19:16.0137644Z [=============                          ] 33% Unzipping... android-ndk-r26d/pyth
+2026-12-27T03:19:16.5132985Z [=============                          ] 33% Unzipping... android-ndk-r26d/sour
+2026-12-27T03:19:16.7281879Z [=============                          ] 33% Unzipping... android-ndk-r26d/simp
+2026-12-27T03:19:16.7283197Z [=============                          ] 33% Unzipping... android-ndk-r26d/ndk-
+2026-12-27T03:19:16.7297904Z [=============                          ] 33% Unzipping... android-ndk-r26d/READ
+2026-12-27T03:19:16.7735186Z [=============                          ] 33% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:17.1969399Z [=============                          ] 34% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:17.3908221Z [=============                          ] 35% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:17.5986898Z [==============                         ] 35% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:17.9283287Z [==============                         ] 36% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:18.3414138Z [==============                         ] 37% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:18.7698927Z [===============                        ] 38% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:19.1791329Z [===============                        ] 39% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:19.3313037Z [===============                        ] 40% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:19.5461262Z [================                       ] 40% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:19.9165338Z [================                       ] 41% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:20.9224810Z [================                       ] 42% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:21.6146340Z [=================                      ] 43% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:22.1092659Z [=================                      ] 44% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:22.3276102Z [=================                      ] 45% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:22.5273118Z [==================                     ] 45% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:22.9603768Z [==================                     ] 46% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:23.4131158Z [==================                     ] 47% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:23.7323911Z [===================                    ] 48% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:24.1490032Z [===================                    ] 49% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:24.4097614Z [===================                    ] 50% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:24.5520735Z [====================                   ] 50% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:25.0307418Z [====================                   ] 51% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:25.3820703Z [====================                   ] 52% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:25.7769316Z [=====================                  ] 53% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:26.1956723Z [=====================                  ] 54% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:26.2604724Z [=====================                  ] 55% Unzipping... android-ndk-r26d/tool
+2026-12-27T03:19:26.2607453Z [=====================                  ] 55% Unzipping... android-ndk-r26d/ndk-
+2026-12-27T03:19:26.4276226Z [=====================                  ] 55% Unzipping... android-ndk-r26d/shad
+2026-12-27T03:19:26.4277890Z [=======================================] 100% Unzipping... android-ndk-r26d/sha
+2026-12-27T03:19:26.6950306Z 
+2026-12-27T03:19:26.7351463Z ##[group]Run gradle/actions/setup-gradle@v4
+2026-12-27T03:19:26.7351792Z with:
+2026-12-27T03:19:26.7351993Z   gradle-version: 8.7
+2026-12-27T03:19:26.7352224Z   cache-disabled: false
+2026-12-27T03:19:26.7352458Z   cache-read-only: false
+2026-12-27T03:19:26.7352694Z   cache-write-only: false
+2026-12-27T03:19:26.7352943Z   cache-overwrite-existing: false
+2026-12-27T03:19:26.7353209Z   cache-cleanup: on-success
+2026-12-27T03:19:26.7353501Z   gradle-home-cache-includes: caches
+notifications
+
+2026-12-27T03:19:26.7353817Z   add-job-summary: always
+2026-12-27T03:19:26.7354071Z   add-job-summary-as-pr-comment: never
+2026-12-27T03:19:26.7354356Z   dependency-graph: disabled
+2026-12-27T03:19:26.7354673Z   dependency-graph-report-dir: dependency-graph-reports
+2026-12-27T03:19:26.7355047Z   dependency-graph-continue-on-failure: true
+2026-12-27T03:19:26.7355359Z   build-scan-publish: false
+2026-12-27T03:19:26.7355782Z   validate-wrappers: true
+2026-12-27T03:19:26.7356066Z   allow-snapshot-wrappers: false
+2026-12-27T03:19:26.7356355Z   gradle-home-cache-strict-match: false
+2026-12-27T03:19:26.7356643Z   workflow-job-context: null
+2026-12-27T03:19:26.7359484Z   github-token: ***
+2026-12-27T03:19:26.7359709Z env:
+2026-12-27T03:19:26.7359898Z   TSUBASA_VERSION: 312.25
+2026-12-27T03:19:26.7360200Z   TSUBASA_REPO: https://github.com/AFK-in-RL/tsubasa.git
+2026-12-27T03:19:26.7360648Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-27T03:19:26.7361128Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-27T03:19:26.7361576Z   ANDROID_NDK_HOME: /usr/local/lib/android/sdk/ndk/26.3.11579264
+2026-12-27T03:19:26.7361900Z ##[endgroup]
+2026-12-27T03:19:27.0990724Z Merged default JDK locations into /home/runner/.m2/toolchains.xml
+2026-12-27T03:19:27.0992642Z Preparing cache for cleanup.
+2026-12-27T03:19:27.0998204Z ##[group]Restore Gradle state from cache
+2026-12-27T03:19:27.2490993Z Cache hit for restore-key: gradle-home-v1|Linux-X64|build[e080f0fdc288b6f0c5023fd4b86f7a10]-0aef09282271626a6bc38c9eb1ef32a0da37b8e2
+2026-12-27T03:19:27.6939705Z Received 224821 of 224821 (100.0%), 0.7 MBs/sec
+2026-12-27T03:19:27.6941825Z Cache Size: ~0 MB (224821 B)
+2026-12-27T03:19:27.6971757Z [command]/usr/bin/tar -xf /home/runner/work/_temp/9820a263-1e58-43b1-81d0-30ddbcb06e81/cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --use-compress-program unzstd
+2026-12-27T03:19:27.7543012Z Cache restored successfully
+2026-12-27T03:19:27.7547556Z Restored cache entry with key gradle-home-v1|Linux-X64|build[e080f0fdc288b6f0c5023fd4b86f7a10]-68eae8d95e8570a5703702a54ee8557edf86ed49 to /home/runner/.gradle/caches,/home/runner/.gradle/notifications,/home/runner/.gradle/.setup-gradle in 653ms
+2026-12-27T03:19:27.8833175Z Cache hit for: gradle-groovy-dsl-v1-e060f0fd4d031a38c41221d1c8efabbf
+2026-12-27T03:19:27.8875131Z Cache hit for: gradle-generated-gradle-jars-v1-d6d47bedd9337a0be6f3a426277e63ee
+2026-12-27T03:19:27.8904445Z Cache hit for: gradle-dependencies-v1-8e1f3472993e2a0929bd2da1e21e17ce
+2026-12-27T03:19:27.8910176Z Cache hit for: gradle-kotlin-dsl-v1-a356115947473731929f7f95e5d88a0f
+2026-12-27T03:19:27.8959687Z Cache hit for: gradle-instrumented-jars-v1-80fc145bf09a7f7ddf497e6ef65595c4
+2026-12-27T03:19:27.8966503Z Cache hit for: gradle-transforms-v1-97fa34e2c4b37771a4c27a6d3b100e6b
+2026-12-27T03:19:28.1222292Z Received 109211 of 109211 (100.0%), 1.2 MBs/sec
+2026-12-27T03:19:28.1223067Z Cache Size: ~0 MB (109211 B)
+2026-12-27T03:19:28.1905659Z [command]/usr/bin/tar -xf /home/runner/work/_temp/677b2ff5-9017-4997-8db0-facd896d44a5/cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --use-compress-program unzstd
+2026-12-27T03:19:28.2032464Z Cache restored successfully
+2026-12-27T03:19:28.2034133Z Restored cache entry with key gradle-groovy-dsl-v1-e060f0fd4d031a38c41221d1c8efabbf to /home/runner/.gradle/caches/*/groovy-dsl/*/ in 447ms
+2026-12-27T03:19:28.2127612Z Received 70002 of 70002 (100.0%), 0.3 MBs/sec
+2026-12-27T03:19:28.2128807Z Cache Size: ~0 MB (70002 B)
+2026-12-27T03:19:28.2153929Z [command]/usr/bin/tar -xf /home/runner/work/_temp/04869474-bbfb-4041-9043-d5475bd2127e/cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --use-compress-program unzstd
+2026-12-27T03:19:28.2240822Z Cache restored successfully
+2026-12-27T03:19:28.2242706Z Restored cache entry with key gradle-instrumented-jars-v1-80fc145bf09a7f7ddf497e6ef65595c4 to /home/runner/.gradle/caches/jars-*/*/ in 469ms
+2026-12-27T03:19:28.3009212Z Received 110249 of 110249 (100.0%), 0.4 MBs/sec
+2026-12-27T03:19:28.3010056Z Cache Size: ~0 MB (110249 B)
+2026-12-27T03:19:28.3029326Z [command]/usr/bin/tar -xf /home/runner/work/_temp/0bb572e0-bf42-4982-9d8c-6fff68b2dde8/cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --use-compress-program unzstd
+2026-12-27T03:19:28.3620854Z Cache restored successfully
+2026-12-27T03:19:28.3625172Z Restored cache entry with key gradle-kotlin-dsl-v1-a356115947473731929f7f95e5d88a0f to /home/runner/.gradle/caches/*/kotlin-dsl/accessors/*/,/home/runner/.gradle/caches/*/kotlin-dsl/scripts/*/ in 607ms
+2026-12-27T03:19:28.8425491Z Received 37946141 of 37946141 (100.0%), 44.8 MBs/sec
+2026-12-27T03:19:28.8426366Z Cache Size: ~36 MB (37946141 B)
+2026-12-27T03:19:28.9064356Z [command]/usr/bin/tar -xf /home/runner/work/_temp/16f67d5f-bbe2-43fa-befb-10171f58cb2a/cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --use-compress-program unzstd
+2026-12-27T03:19:29.0138984Z Received 92274688 of 158850260 (58.1%), 88.0 MBs/sec
+2026-12-27T03:19:29.0478391Z Received 71375830 of 92347350 (77.3%), 67.9 MBs/sec
+2026-12-27T03:19:29.2722813Z Received 92347350 of 92347350 (100.0%), 71.7 MBs/sec
+2026-12-27T03:19:29.2734962Z Cache Size: ~88 MB (92347350 B)
+2026-12-27T03:19:29.2746896Z [command]/usr/bin/tar -xf /home/runner/work/_temp/22486cf9-ace4-4e3a-947f-1c90c9a516e1/cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --use-compress-program unzstd
+2026-12-27T03:19:29.2958392Z Cache restored successfully
+2026-12-27T03:19:29.2980341Z Restored cache entry with key gradle-generated-gradle-jars-v1-d6d47bedd9337a0be6f3a426277e63ee to /home/runner/.gradle/caches/8.7/generated-gradle-jars/gradle-api-8.7.jar in 1542ms
+2026-12-27T03:19:29.4381081Z Received 158850260 of 158850260 (100.0%), 106.4 MBs/sec
+2026-12-27T03:19:29.4382252Z Cache Size: ~151 MB (158850260 B)
+2026-12-27T03:19:29.4448702Z [command]/usr/bin/tar -xf /home/runner/work/_temp/1d949399-06f6-4365-a883-b61ba1144711/cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --use-compress-program unzstd
+2026-12-27T03:19:29.9333360Z Cache restored successfully
+2026-12-27T03:19:29.9429248Z Restored cache entry with key gradle-dependencies-v1-8e1f3472993e2a0929bd2da1e21e17ce to /home/runner/.gradle/caches/modules-*/files-*/*/*/*/* in 2187ms
+2026-12-27T03:19:30.1678644Z Cache restored successfully
+2026-12-27T03:19:30.1731197Z Restored cache entry with key gradle-transforms-v1-97fa34e2c4b37771a4c27a6d3b100e6b to /home/runner/.gradle/caches/transforms-4/*/,/home/runner/.gradle/caches/*/transforms/*/ in 2416ms
+2026-12-27T03:19:30.1834623Z ##[endgroup]
+2026-12-27T03:19:30.1973169Z ##[group]All Gradle Wrapper jars are valid
+2026-12-27T03:19:30.1973988Z 
+2026-12-27T03:19:30.1974492Z ##[endgroup]
+2026-12-27T03:19:30.3256908Z ##[group]Provision Gradle 8.7
+2026-12-27T03:19:33.1730728Z Cache hit for: gradle-8.7
+2026-12-27T03:19:34.2500976Z Received 133909426 of 133909426 (100.0%), 136.4 MBs/sec
+2026-12-27T03:19:34.2503540Z Cache Size: ~128 MB (133909426 B)
+2026-12-27T03:19:34.2531740Z [command]/usr/bin/tar -xf /home/runner/work/_temp/bbc7c59e-4e5d-43e6-8a1b-111e1671eb65/cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --use-compress-program unzstd
+2026-12-27T03:19:34.4338780Z Cache restored successfully
+2026-12-27T03:19:34.4395662Z Restored Gradle distribution gradle-8.7 from cache to /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.7-bin.zip
+2026-12-27T03:19:34.4414605Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.7-bin.zip
+2026-12-27T03:19:35.4006978Z Extracted Gradle 8.7 to /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.7
+2026-12-27T03:19:35.4009164Z Provisioned Gradle executable /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.7/bin/gradle
+2026-12-27T03:19:35.4010902Z ##[endgroup]
+2026-12-27T03:19:35.4328160Z ##[group]Run go install golang.org/x/mobile/cmd/gomobile@latest
+2026-12-27T03:19:35.4329127Z [36;1mgo install golang.org/x/mobile/cmd/gomobile@latest[0m
+2026-12-27T03:19:35.4329928Z [36;1mgo install golang.org/x/mobile/cmd/gobind@latest[0m
+2026-12-27T03:19:35.4330684Z [36;1mecho "$(go env GOPATH)/bin" >> "$GITHUB_PATH"[0m
+2026-12-27T03:19:35.4385570Z shell: /usr/bin/bash -e {0}
+2026-12-27T03:19:35.4386105Z env:
+2026-12-27T03:19:35.4386529Z   TSUBASA_VERSION: 312.25
+2026-12-27T03:19:35.4387427Z   TSUBASA_REPO: https://github.com/AFK-in-RL/tsubasa.git
+2026-12-27T03:19:35.4388685Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-27T03:19:35.4389765Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-27T03:19:35.4390729Z   ANDROID_NDK_HOME: /usr/local/lib/android/sdk/ndk/26.3.11579264
+2026-12-27T03:19:35.4391518Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-27T03:19:35.4392225Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-27T03:19:35.4392833Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-27T03:19:35.4393451Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+2026-12-27T03:19:35.4394343Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-27T03:19:35.4395315Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-27T03:19:35.4395983Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-27T03:19:35.4396562Z ##[endgroup]
+2026-12-27T03:19:35.8086860Z go: downloading golang.org/x/mobile v0.0.0-20261210021432-8278c22f72ca
+2026-12-27T03:19:36.2693803Z go: downloading golang.org/x/mod v0.44.0
+2026-12-27T03:19:36.3103556Z go: downloading golang.org/x/sync v0.25.0
+2026-12-27T03:19:36.3169737Z go: downloading golang.org/x/tools v0.54.0
+2026-12-27T03:19:56.1445905Z ##[group]Run gomobile init
+2026-12-27T03:19:56.1446597Z [36;1mgomobile init[0m
+2026-12-27T03:19:56.1447360Z [36;1mgo get golang.org/x/mobile@latest[0m
+2026-12-27T03:19:56.1447984Z [36;1mmkdir -p app/libs[0m
+2026-12-27T03:19:56.1448519Z [36;1mgomobile bind \[0m
+2026-12-27T03:19:56.1449121Z [36;1m  -target "android/arm64,android/arm" \[0m
+2026-12-27T03:19:56.1449780Z [36;1m  -androidapi 26 \[0m
+2026-12-27T03:19:56.1450338Z [36;1m  -javapkg com.tsubasa \[0m
+2026-12-27T03:19:56.1451242Z [36;1m  -ldflags "-X github.com/AFK-in-RL/tsubasa/version.Version=${TSUBASA_VERSION}" \[0m
+2026-12-27T03:19:56.1452096Z [36;1m  -o ../app/libs/tsubasa.aar \[0m
+2026-12-27T03:19:56.1452649Z [36;1m  ./mobile[0m
+2026-12-27T03:19:56.1490932Z shell: /usr/bin/bash -e {0}
+2026-12-27T03:19:56.1491243Z env:
+2026-12-27T03:19:56.1491478Z   TSUBASA_VERSION: 312.25
+2026-12-27T03:19:56.1491851Z   TSUBASA_REPO: https://github.com/AFK-in-RL/tsubasa.git
+2026-12-27T03:19:56.1492385Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-27T03:19:56.1492942Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-27T03:19:56.1493457Z   ANDROID_NDK_HOME: /usr/local/lib/android/sdk/ndk/26.3.11579264
+2026-12-27T03:19:56.1493880Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-27T03:19:56.1494238Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-27T03:19:56.1494575Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-27T03:19:56.1494918Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+2026-12-27T03:19:56.1495402Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-27T03:19:56.1495925Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-27T03:19:56.1496286Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-27T03:19:56.1496624Z ##[endgroup]
+2026-12-27T03:19:56.7033771Z go: downloading golang.org/x/sys v0.51.0
+2026-12-27T03:19:56.9039547Z go: added golang.org/x/mobile v0.0.0-20261210021432-8278c22f72ca
+2026-12-27T03:19:56.9048188Z go: upgraded golang.org/x/sys v0.50.0 => v0.51.0
+2026-12-27T03:20:42.8358554Z gomobile: open ../app/libs/tsubasa.aar: no such file or directory
+2026-12-27T03:20:42.8372990Z ##[error]Process completed with exit code 1.
+2026-12-27T03:20:42.8558578Z Post job cleanup.
+2026-12-27T03:20:43.1026521Z In post-action step
+2026-12-27T03:20:43.1039230Z ##[group]Stopping Gradle daemons
+2026-12-27T03:20:43.1041047Z ##[endgroup]
+2026-12-27T03:20:43.1055102Z ##[group]Provision Gradle >= 8.11
+2026-12-27T03:20:43.8929549Z Gradle distribution 8.11 not found in cache. Will download.
+2026-12-27T03:20:44.8578438Z Downloaded https://services.gradle.org/distributions/gradle-8.11-bin.zip to /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.11-bin.zip (size 136917193)
+2026-12-27T03:20:44.8791410Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --files-from manifest.txt --use-compress-program zstdmt
+2026-12-27T03:20:46.2078337Z Sent 2367846 of 136585574 (1.7%), 2.3 MBs/sec
+2026-12-27T03:20:46.9496305Z Sent 136585574 of 136585574 (100.0%), 74.6 MBs/sec
+2026-12-27T03:20:47.1317457Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.11-bin.zip
+2026-12-27T03:20:48.1112341Z Extracted Gradle 8.11 to /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.11
+2026-12-27T03:20:48.1114150Z Provisioned Gradle executable /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.11/bin/gradle
+2026-12-27T03:20:48.1115689Z ##[endgroup]
+2026-12-27T03:20:48.1122369Z ##[group]Executing Gradle to clean up caches
+2026-12-27T03:20:48.1123082Z Cleaning up caches last used before 1798341567099
+2026-12-27T03:20:48.1126225Z [command]/home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.11/bin/gradle -g /home/runner/.gradle -I init.gradle --info --no-daemon --no-scan --build-cache -DGITHUB_DEPENDENCY_GRAPH_ENABLED=false -DGRADLE_ACTIONS_SKIP_BUILD_RESULT_CAPTURE=true noop
+2026-12-27T03:20:48.6276028Z Initialized native services in: /home/runner/.gradle/native
+2026-12-27T03:20:48.6308196Z Initialized jansi services in: /home/runner/.gradle/native
+2026-12-27T03:20:48.7399526Z 
+2026-12-27T03:20:48.7406695Z Welcome to Gradle 8.11!
+2026-12-27T03:20:48.7407781Z 
+2026-12-27T03:20:48.7408361Z Here are the highlights of this release:
+2026-12-27T03:20:48.7409452Z  - Parallel load and store for Configuration Cache
+2026-12-27T03:20:48.7410396Z  - Java compilation errors at the end of the build output
+2026-12-27T03:20:48.7411258Z  - Consolidated report for warnings and deprecations
+2026-12-27T03:20:48.7411730Z 
+2026-12-27T03:20:48.7412185Z For more details see https://docs.gradle.org/8.11/release-notes.html
+2026-12-27T03:20:48.7412787Z 
+2026-12-27T03:20:48.8391667Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.11/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+2026-12-27T03:20:48.9412387Z Starting process 'Gradle build daemon'. Working directory: /home/runner/.gradle/daemon/8.11 Command: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED -XX:MaxMetaspaceSize=384m -XX:+HeapDumpOnOutOfMemoryError -Xms256m -Xmx512m -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -cp /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.11/lib/gradle-daemon-main-8.11.jar -javaagent:/home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.11/lib/agents/gradle-instrumentation-agent-8.11.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.11
+2026-12-27T03:20:48.9419495Z Successfully started process 'Gradle build daemon'
+2026-12-27T03:20:50.0400012Z An attempt to start the daemon took 1.111 secs.
+2026-12-27T03:20:50.1390339Z The client will now receive all logging from the daemon (pid: 9378). The daemon log file: /home/runner/.gradle/daemon/8.11/daemon-9378.out.log
+2026-12-27T03:20:50.1391794Z Daemon will be stopped at the end of the build 
+2026-12-27T03:20:50.4388179Z Using 4 worker leases.
+2026-12-27T03:20:50.7390298Z Received JVM installation metadata from '/usr/lib/jvm/temurin-17-jdk-amd64': {JAVA_HOME=/usr/lib/jvm/temurin-17-jdk-amd64, JAVA_VERSION=17.0.21.1, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.21.1+2, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.21.1+2, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+2026-12-27T03:20:51.0400683Z Watching the file system is configured to be enabled if available
+2026-12-27T03:20:51.1396985Z Now considering [/home/runner/work/_temp/dummy-cleanup-project] as hierarchies to watch
+2026-12-27T03:20:51.1398196Z File system watching is active
+2026-12-27T03:20:51.5406804Z Caching disabled for Groovy DSL script compilation (cp_init) because:
+2026-12-27T03:20:51.5407823Z   Build cache is disabled
+2026-12-27T03:20:51.5408390Z   Not worth caching.
+2026-12-27T03:20:51.5409041Z Compiling initialization script '/home/runner/work/_temp/dummy-cleanup-project/init.gradle' using SubsetScriptTransformer.
+2026-12-27T03:20:52.2419981Z Caching disabled for Groovy DSL script compilation (init) because:
+2026-12-27T03:20:52.2437801Z   Build cache is disabled
+2026-12-27T03:20:52.2438617Z   Not worth caching.
+2026-12-27T03:20:52.2468401Z Compiling initialization script '/home/runner/work/_temp/dummy-cleanup-project/init.gradle' using BuildScriptTransformer.
+2026-12-27T03:20:53.1398750Z Caching disabled for Groovy DSL script compilation (cp_init) because:
+2026-12-27T03:20:53.1400343Z   Build cache is disabled
+2026-12-27T03:20:53.1401158Z   Not worth caching.
+2026-12-27T03:20:53.1402588Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.build-result-capture.init.gradle' using SubsetScriptTransformer.
+2026-12-27T03:20:54.0418680Z Caching disabled for Groovy DSL script compilation (init) because:
+2026-12-27T03:20:54.0446012Z   Build cache is disabled
+2026-12-27T03:20:54.0446831Z   Not worth caching.
+2026-12-27T03:20:54.0448423Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.build-result-capture.init.gradle' using BuildScriptTransformer.
+2026-12-27T03:20:54.5389044Z gradle/actions: Not capturing build results
+2026-12-27T03:20:54.5393661Z Caching disabled for Groovy DSL script compilation (cp_init) because:
+2026-12-27T03:20:54.5394721Z   Build cache is disabled
+2026-12-27T03:20:54.5395406Z   Not worth caching.
+2026-12-27T03:20:54.5396970Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.github-dependency-graph.init.gradle' using SubsetScriptTransformer.
+2026-12-27T03:20:54.6389320Z Caching disabled for Groovy DSL script compilation (init) because:
+2026-12-27T03:20:54.6408292Z   Build cache is disabled
+2026-12-27T03:20:54.6438213Z   Not worth caching.
+2026-12-27T03:20:54.6448991Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.github-dependency-graph.init.gradle' using BuildScriptTransformer.
+2026-12-27T03:20:54.8391483Z Caching disabled for Groovy DSL script compilation (cp_init) because:
+2026-12-27T03:20:54.8392687Z   Build cache is disabled
+2026-12-27T03:20:54.8393426Z   Not worth caching.
+2026-12-27T03:20:54.8394797Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.inject-develocity.init.gradle' using SubsetScriptTransformer.
+2026-12-27T03:20:55.6390395Z Caching disabled for Groovy DSL script compilation (init) because:
+2026-12-27T03:20:55.6411328Z   Build cache is disabled
+2026-12-27T03:20:55.6412191Z   Not worth caching.
+2026-12-27T03:20:55.6414042Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.inject-develocity.init.gradle' using BuildScriptTransformer.
+2026-12-27T03:20:56.0398351Z Starting Build
+2026-12-27T03:20:56.0399751Z Caching disabled for Groovy DSL script compilation (cp_settings) because:
+2026-12-27T03:20:56.0400818Z   Build cache is disabled
+2026-12-27T03:20:56.0401561Z   Not worth caching.
+2026-12-27T03:20:56.0402836Z Compiling settings file '/home/runner/work/_temp/dummy-cleanup-project/settings.gradle' using SubsetScriptTransformer.
+2026-12-27T03:20:56.0404352Z Caching disabled for Groovy DSL script compilation (settings) because:
+2026-12-27T03:20:56.0405827Z   Build cache is disabled
+2026-12-27T03:20:56.0406543Z   Not worth caching.
+2026-12-27T03:20:56.0407955Z Compiling settings file '/home/runner/work/_temp/dummy-cleanup-project/settings.gradle' using BuildScriptTransformer.
+2026-12-27T03:20:56.0414127Z Settings evaluated using settings file '/home/runner/work/_temp/dummy-cleanup-project/settings.gradle'.
+2026-12-27T03:20:56.1427455Z Using local directory build cache for the root build (location = /home/runner/.gradle/caches/build-cache-1, remove unused entries = older than 2026-12-27 03:19:27 UTC).
+2026-12-27T03:20:56.2389613Z Projects loaded. Root project using build file '/home/runner/work/_temp/dummy-cleanup-project/build.gradle'.
+2026-12-27T03:20:56.2397523Z Included projects: [root project 'dummy-cleanup-project']
+2026-12-27T03:20:56.5407844Z 
+2026-12-27T03:20:56.5438224Z > Configure project :
+2026-12-27T03:20:56.5443734Z Evaluating root project 'dummy-cleanup-project' using build file '/home/runner/work/_temp/dummy-cleanup-project/build.gradle'.
+2026-12-27T03:20:56.5478117Z Caching disabled for Groovy DSL script compilation (cp_proj) because:
+2026-12-27T03:20:56.5479236Z   Not worth caching.
+2026-12-27T03:20:56.5480334Z Compiling build file '/home/runner/work/_temp/dummy-cleanup-project/build.gradle' using SubsetScriptTransformer.
+2026-12-27T03:20:56.5481839Z Caching disabled for Groovy DSL script compilation (proj) because:
+2026-12-27T03:20:56.5482749Z   Not worth caching.
+2026-12-27T03:20:56.5483911Z Compiling build file '/home/runner/work/_temp/dummy-cleanup-project/build.gradle' using BuildScriptTransformer.
+2026-12-27T03:20:56.5485186Z All projects evaluated.
+2026-12-27T03:20:56.5485915Z Task name matched 'noop'
+2026-12-27T03:20:56.5486721Z Selected primary task 'noop' from project :
+2026-12-27T03:20:56.5487898Z Tasks to be executed: [task ':noop']
+2026-12-27T03:20:56.5488645Z Tasks that were excluded: []
+2026-12-27T03:20:56.5489545Z Resolve mutations for :noop (Thread[Execution worker,5,main]) started.
+2026-12-27T03:20:56.6387417Z :noop (Thread[Execution worker,5,main]) started.
+2026-12-27T03:20:56.6388530Z 
+2026-12-27T03:20:56.6390915Z > Task :noop UP-TO-DATE
+2026-12-27T03:20:56.6396476Z Skipping task ':noop' as it has no actions.
+2026-12-27T03:20:56.6397355Z 
+2026-12-27T03:20:56.6397812Z BUILD SUCCESSFUL in 8s
+2026-12-27T03:20:56.8391676Z jars (/home/runner/.gradle/caches/jars-9) cleanup deleted 0 files/directories.
+2026-12-27T03:20:56.8393067Z jars (/home/runner/.gradle/caches/jars-9) removing files not accessed on or after Sun Dec 27 03:19:27 UTC 2026.
+2026-12-27T03:20:56.8394366Z jars (/home/runner/.gradle/caches/jars-9) cleanup deleted 8 files/directories.
+2026-12-27T03:20:56.8395370Z jars (/home/runner/.gradle/caches/jars-9) cleaned up in 0.025 secs.
+2026-12-27T03:20:56.8396387Z artifact cache (/home/runner/.gradle/caches/modules-2) cleanup deleted 0 files/directories.
+2026-12-27T03:20:56.8398210Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/resources-2.1] cleanup deleted 0 files/directories.
+2026-12-27T03:20:56.8400328Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/resources-2.1] removing files not accessed on or after Sun Dec 27 03:19:27 UTC 2026.
+2026-12-27T03:20:56.8402539Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/resources-2.1] cleanup deleted 0 files/directories.
+2026-12-27T03:20:56.8404576Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/files-2.1] cleanup deleted 0 files/directories.
+2026-12-27T03:20:56.8405789Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/files-2.1] removing files not accessed on or after Sun Dec 27 03:19:27 UTC 2026.
+2026-12-27T03:20:57.1389041Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/files-2.1] cleanup deleted 812 files/directories.
+2026-12-27T03:20:57.2387813Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/metadata-2.107] cleanup deleted 1 files/directories.
+2026-12-27T03:20:57.3388555Z artifact cache (/home/runner/.gradle/caches/modules-2) cleanup deleted 1 files/directories.
+2026-12-27T03:20:57.3389738Z artifact cache (/home/runner/.gradle/caches/modules-2) cleaned up in 0.557 secs.
+2026-12-27T03:20:57.4783832Z ##[endgroup]
+2026-12-27T03:20:57.4785093Z ##[group]Caching Gradle state
+2026-12-27T03:20:57.5212379Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --files-from manifest.txt --use-compress-program zstdmt
+2026-12-27T03:20:57.5458037Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --files-from manifest.txt --use-compress-program zstdmt
+2026-12-27T03:20:57.8185165Z Sent 70921 of 70921 (100.0%), 0.4 MBs/sec
+2026-12-27T03:20:57.9326634Z Sent 110106 of 110106 (100.0%), 0.4 MBs/sec
+2026-12-27T03:20:57.9684070Z Saved cache entry with key gradle-instrumented-jars-v1-9bf17dd3bd7b79ae618299b63b823fe8 from /home/runner/.gradle/caches/jars-*/*/ in 473ms
+2026-12-27T03:20:58.0734387Z Saved cache entry with key gradle-groovy-dsl-v1-f5eee7c1cf8de5b5e483163392cee419 from /home/runner/.gradle/caches/*/groovy-dsl/*/ in 556ms
+2026-12-27T03:20:58.0930909Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/tsubasa-android/tsubasa-android --files-from manifest.txt --use-compress-program zstdmt
+2026-12-27T03:20:58.3990772Z Sent 16387 of 16387 (100.0%), 0.1 MBs/sec
+2026-12-27T03:20:58.5422048Z Saved cache entry with key gradle-home-v1|Linux-X64|build[e080f0fdc288b6f0c5023fd4b86f7a10]-68eae8d95e8570a5703702a54ee8557edf86ed49 from /home/runner/.gradle/caches,/home/runner/.gradle/notifications,/home/runner/.gradle/.setup-gradle in 462ms
+2026-12-27T03:20:58.5424172Z ##[endgroup]
+2026-12-27T03:20:58.5432293Z Generating Job Summary
+2026-12-27T03:20:58.5450588Z Completed post-action step
+2026-12-27T03:20:58.5763745Z Post job cleanup.
+2026-12-27T03:20:58.7170489Z (node:9463) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-27T03:20:58.7171464Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-27T03:20:58.7430297Z Post job cleanup.
+2026-12-27T03:20:58.8366942Z [command]/usr/bin/git version
+2026-12-27T03:20:58.8420020Z git version 2.56.1
+2026-12-27T03:20:58.8468350Z Temporarily overriding HOME='/home/runner/work/_temp/6c268ccf-0969-49a8-bc52-f4fbdaa21d5c' before making global git config changes
+2026-12-27T03:20:58.8470192Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T03:20:58.8475052Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/tsubasa-android/tsubasa-android
+2026-12-27T03:20:58.8521500Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T03:20:58.8579464Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T03:20:58.8957365Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T03:20:58.8994203Z http.https://github.com/.extraheader
+2026-12-27T03:20:58.9008286Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-27T03:20:58.9071451Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T03:20:58.9383534Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T03:20:58.9446860Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T03:20:58.9885917Z Cleaning up orphan processes
+2026-12-27T03:20:59.0286205Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5, actions/setup-java@v4, gradle/actions/setup-gradle@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

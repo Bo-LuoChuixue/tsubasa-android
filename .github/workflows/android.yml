@@ -62,7 +62,7 @@ jobs:
         run: |
           gomobile init
           go get golang.org/x/mobile@latest
-          mkdir -p app/libs
+          mkdir -p ../app/libs
           gomobile bind \
             -target "android/arm64,android/arm" \
             -androidapi 26 \
