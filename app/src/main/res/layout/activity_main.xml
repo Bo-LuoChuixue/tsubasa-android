@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <com.tsubasa.mobile.widget.AuroraBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingLeft="24dp"
+            android:paddingTop="30dp"
+            android:paddingRight="24dp"
+            android:paddingBottom="30dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.3"
+                android:text="TSUBASA"
+                android:textColor="#F5F8FF"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:letterSpacing="0.22"
+                android:text="LIQUID TUNNEL · ENGINE 312.25"
+                android:textColor="#A8D6FF"
+                android:textSize="10sp" />
+
+            <!-- hero status card -->
+            <com.tsubasa.mobile.widget.GlassCard
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:padding="22dp"
+                app:glassRadius="30dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <com.tsubasa.mobile.widget.PulseDotView
+                            android:id="@+id/dot"
+                            android:layout_width="26dp"
+                            android:layout_height="26dp" />
+
+                        <TextView
+                            android:id="@+id/tvState"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:layout_weight="1"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="@string/state_stopped"
+                            android:textColor="#F5F8FF"
+                            android:textSize="30sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvServer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:ellipsize="end"
+                        android:singleLine="true"
+                        android:text="未配置服务器"
+                        android:textColor="#A3B0C7"
+                        android:textSize="13sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="18dp"
+                        android:background="#26FFFFFF" />
+
+                    <!-- stats grid -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/StatLabel"
+                                android:text="延迟 RTT" />
+
+                            <TextView
+                                android:id="@+id/tvRtt"
+                                style="@style/StatValue"
+                                android:text="—" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/StatLabel"
+                                android:text="带宽" />
+
+                            <TextView
+                                android:id="@+id/tvBw"
+                                style="@style/StatValue"
+                                android:text="—" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/StatLabel"
+                                android:text="残余丢包" />
+
+                            <TextView
+                                android:id="@+id/tvLoss"
+                                style="@style/StatValue"
+                                android:text="—" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/StatLabel"
+                                android:text="连接时长" />
+
+                            <TextView
+                                android:id="@+id/tvUptime"
+                                style="@style/StatValue"
+                                android:text="—" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvTraffic"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        android:letterSpacing="0.03"
+                        android:text="↓ 0 B    ↑ 0 B"
+                        android:textColor="#DCE7F7"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tvFec"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="FEC 已修复 0 / 交付 0"
+                        android:textColor="#8FA2BF"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvError"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:textColor="#FF8A93"
+                        android:textSize="13sp"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </com.tsubasa.mobile.widget.GlassCard>
+
+            <Button
+                android:id="@+id/btnConnect"
+                android:layout_width="match_parent"
+                android:layout_height="76dp"
+                android:layout_marginTop="22dp"
+                android:background="@drawable/bg_glass_primary"
+                android:defaultFocusHighlightEnabled="false"
+                android:elevation="12dp"
+                android:focusable="true"
+                android:letterSpacing="0.1"
+                android:outlineAmbientShadowColor="#403B7CFF"
+                android:outlineSpotShadowColor="#993B7CFF"
+                android:stateListAnimator="@null"
+                android:text="@string/connect"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="21sp"
+                android:textStyle="bold" />
+
+            <!-- floating capsule bar -->
+            <com.tsubasa.mobile.widget.GlassCard
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:padding="6dp"
+                app:glassRadius="999dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnConfig"
+                        style="@style/ChipButton"
+                        android:text="@string/btn_config" />
+
+                    <Button
+                        android:id="@+id/btnLogs"
+                        style="@style/ChipButton"
+                        android:text="@string/btn_logs" />
+
+                    <Button
+                        android:id="@+id/btnUpdate"
+                        style="@style/ChipButton"
+                        android:text="@string/btn_update" />
+                </LinearLayout>
+            </com.tsubasa.mobile.widget.GlassCard>
+
+            <TextView
+                android:id="@+id/tvHint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:lineSpacingExtra="3dp"
+                android:text="@string/hint_first"
+                android:textColor="#8A99B3"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvVersion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text=""
+                android:textColor="#74839C"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <com.tsubasa.mobile.widget.AuroraBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="18dp"
+            android:paddingTop="22dp"
+            android:paddingRight="18dp"
+            android:paddingBottom="34dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:letterSpacing="0.04"
+                android:text="连接配置"
+                android:textColor="#F5F8FF"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="4dp"
+                android:letterSpacing="0.2"
+                android:text="CONFIGURATION · TSUBASA 312.25"
+                android:textColor="#9FD4FF"
+                android:textSize="10sp" />
+
+            <!-- 快速导入 -->
+            <com.tsubasa.mobile.widget.GlassCard
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:padding="18dp"
+                app:glassRadius="26dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Section"
+                        android:text="快速导入" />
+
+                    <EditText
+                        android:id="@+id/etLink"
+                        style="@style/Input"
+                        android:layout_marginTop="8dp"
+                        android:hint="粘贴 tsubasa:// 链接，或订阅地址 http(s)://" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/btnImport"
+                            android:layout_width="0dp"
+                            android:layout_height="52dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_glass_button"
+                            android:defaultFocusHighlightEnabled="false"
+                            android:focusable="true"
+                            android:stateListAnimator="@null"
+                            android:text="导入链接"
+                            android:textAllCaps="false"
+                            android:textColor="#F5F8FF"
+                            android:textSize="15sp" />
+
+                        <Space
+                            android:layout_width="10dp"
+                            android:layout_height="1dp" />
+
+                        <Button
+                            android:id="@+id/btnSubscribe"
+                            android:layout_width="0dp"
+                            android:layout_height="52dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_glass_button"
+                            android:defaultFocusHighlightEnabled="false"
+                            android:focusable="true"
+                            android:stateListAnimator="@null"
+                            android:text="导入订阅"
+                            android:textAllCaps="false"
+                            android:textColor="#F5F8FF"
+                            android:textSize="15sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.tsubasa.mobile.widget.GlassCard>
+
+            <!-- 服务器 -->
+            <com.tsubasa.mobile.widget.GlassCard
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:padding="18dp"
+                app:glassRadius="26dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Section"
+                        android:text="服务器" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="服务器地址（host:port，多个用英文逗号分隔作故障转移）" />
+
+                    <EditText
+                        android:id="@+id/etServer"
+                        style="@style/Input"
+                        android:hint="example.com:15300"
+                        android:inputType="textUri" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="密码（与服务端 TSUBASA_PASSWORD 相同）" />
+
+                    <EditText
+                        android:id="@+id/etPassword"
+                        style="@style/Input"
+                        android:hint="PSK 密码"
+                        android:inputType="textPassword" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="附加服务器地址（可选，also：IP 或 IP:PORT，逗号分隔）" />
+
+                    <EditText
+                        android:id="@+id/etAlso"
+                        style="@style/Input"
+                        android:hint="例如 2001:db8::1 或 1.2.3.4:15301" />
+                </LinearLayout>
+            </com.tsubasa.mobile.widget.GlassCard>
+
+            <!-- 隧道 -->
+            <com.tsubasa.mobile.widget.GlassCard
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:padding="18dp"
+                app:glassRadius="26dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Section"
+                        android:text="隧道 · VpnService" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="隧道内地址（与服务端 -tun-addr 同网段；可加 ,fd09::2/64 启用 IPv6）" />
+
+                    <EditText
+                        android:id="@+id/etTunAddr"
+                        style="@style/Input"
+                        android:hint="10.9.0.2/24"
+                        android:inputType="text" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="DNS 服务器（逗号分隔）" />
+
+                    <EditText
+                        android:id="@+id/etDns"
+                        style="@style/Input"
+                        android:hint="1.1.1.1, 8.8.8.8"
+                        android:inputType="text" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="路由（0.0.0.0/0 = 全局；或写分流网段，如 10.0.0.0/8, 192.168.0.0/16）" />
+
+                    <EditText
+                        android:id="@+id/etRoutes"
+                        style="@style/Input"
+                        android:hint="0.0.0.0/0"
+                        android:inputType="text" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Label"
+                                android:layout_marginTop="0dp"
+                                android:text="TUN MTU" />
+
+                            <EditText
+                                android:id="@+id/etTunMtu"
+                                style="@style/Input"
+                                android:hint="1380"
+                                android:inputType="number" />
+                        </LinearLayout>
+
+                        <Space
+                            android:layout_width="12dp"
+                            android:layout_height="1dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Label"
+                                android:layout_marginTop="0dp"
+                                android:text="线路最大负载 MTU" />
+
+                            <EditText
+                                android:id="@+id/etMtu"
+                                style="@style/Input"
+                                android:hint="1452"
+                                android:inputType="number" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.tsubasa.mobile.widget.GlassCard>
+
+            <!-- 抗丢包与性能 -->
+            <com.tsubasa.mobile.widget.GlassCard
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:padding="18dp"
+                app:glassRadius="26dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Section"
+                        android:layout_marginBottom="8dp"
+                        android:text="抗丢包与性能" />
+
+                    <Switch
+                        android:id="@+id/swFec"
+                        style="@style/SwitchRow"
+                        android:text="前向纠错 FEC（强烈建议开启）" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Label"
+                                android:layout_marginTop="0dp"
+                                android:text="FEC 代大小" />
+
+                            <EditText
+                                android:id="@+id/etFecGen"
+                                style="@style/Input"
+                                android:hint="16"
+                                android:inputType="number" />
+                        </LinearLayout>
+
+                        <Space
+                            android:layout_width="12dp"
+                            android:layout_height="1dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Label"
+                                android:layout_marginTop="0dp"
+                                android:text="残余丢包目标" />
+
+                            <EditText
+                                android:id="@+id/etFecTarget"
+                                style="@style/Input"
+                                android:hint="0.001"
+                                android:inputType="numberDecimal" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <Switch
+                        android:id="@+id/swHarq"
+                        style="@style/SwitchRow"
+                        android:text="FEC HARQ（对仍无法恢复的代请求补发包）" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Label"
+                                android:layout_marginTop="0dp"
+                                android:text="并发路径数（1–8）" />
+
+                            <EditText
+                                android:id="@+id/etPaths"
+                                style="@style/Input"
+                                android:hint="4"
+                                android:inputType="number" />
+                        </LinearLayout>
+
+                        <Space
+                            android:layout_width="12dp"
+                            android:layout_height="1dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                style="@style/Label"
+                                android:layout_marginTop="0dp"
+                                android:text="保活间隔（秒，0 = 关闭）" />
+
+                            <EditText
+                                android:id="@+id/etKeepalive"
+                                style="@style/Input"
+                                android:hint="15"
+                                android:inputType="number" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <Switch
+                        android:id="@+id/swObfs"
+                        style="@style/SwitchRow"
+                        android:text="混淆 obfs（与 look 二选一）" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="混淆前缀" />
+
+                    <Spinner
+                        android:id="@+id/spObfsPrefix"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/bg_glass_input"
+                        android:paddingLeft="16dp"
+                        android:paddingRight="16dp" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="线路外观 look（与 obfs 二选一）" />
+
+                    <Spinner
+                        android:id="@+id/spLook"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/bg_glass_input"
+                        android:paddingLeft="16dp"
+                        android:paddingRight="16dp" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="look=quic 时伪装的网站域名（需服务端支持且路径能过 1250 字节包）" />
+
+                    <EditText
+                        android:id="@+id/etLookName"
+                        style="@style/Input"
+                        android:hint="例如 www.apple.com"
+                        android:inputType="textUri" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="会话轮换 hop" />
+
+                    <Spinner
+                        android:id="@+id/spHop"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/bg_glass_input"
+                        android:paddingLeft="16dp"
+                        android:paddingRight="16dp" />
+
+                    <Switch
+                        android:id="@+id/swCalibrate"
+                        style="@style/SwitchRow"
+                        android:text="启动时自校准丢包窗口与路径 MTU" />
+
+                    <Switch
+                        android:id="@+id/swPmtu"
+                        style="@style/SwitchRow"
+                        android:text="校准时探测路径 MTU" />
+
+                    <Switch
+                        android:id="@+id/swReorder"
+                        style="@style/SwitchRow"
+                        android:text="接收端重排序（避免内层 TCP 误判乱序为丢包）" />
+
+                    <Switch
+                        android:id="@+id/swCC"
+                        style="@style/SwitchRow"
+                        android:text="拥塞限速 cc（实验性，需服务端同样开启）" />
+
+                    <Switch
+                        android:id="@+id/swBlockIPv6"
+                        style="@style/SwitchRow"
+                        android:text="拒绝内层 IPv6（只走 IPv4）" />
+
+                    <Switch
+                        android:id="@+id/swVerbose"
+                        style="@style/SwitchRow"
+                        android:text="详细日志" />
+                </LinearLayout>
+            </com.tsubasa.mobile.widget.GlassCard>
+
+            <!-- 更新 -->
+            <com.tsubasa.mobile.widget.GlassCard
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:padding="18dp"
+                app:glassRadius="26dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Section"
+                        android:text="软件更新" />
+
+                    <TextView
+                        style="@style/Label"
+                        android:text="更新清单地址（update.json，或 GitHub Releases 的 latest 接口）" />
+
+                    <EditText
+                        android:id="@+id/etUpdateUrl"
+                        style="@style/Input"
+                        android:hint="https://example.com/tsubasa/update.json"
+                        android:inputType="textUri" />
+
+                    <Switch
+                        android:id="@+id/swAutoUpdate"
+                        style="@style/SwitchRow"
+                        android:text="启动时自动检查更新" />
+                </LinearLayout>
+            </com.tsubasa.mobile.widget.GlassCard>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnCancel"
+                    android:layout_width="0dp"
+                    android:layout_height="62dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_glass_button"
+                    android:defaultFocusHighlightEnabled="false"
+                    android:focusable="true"
+                    android:stateListAnimator="@null"
+                    android:text="取消"
+                    android:textAllCaps="false"
+                    android:textColor="#F5F8FF"
+                    android:textSize="17sp" />
+
+                <Space
+                    android:layout_width="12dp"
+                    android:layout_height="1dp" />
+
+                <Button
+                    android:id="@+id/btnSave"
+                    android:layout_width="0dp"
+                    android:layout_height="62dp"
+                    android:layout_weight="2"
+                    android:background="@drawable/bg_glass_primary"
+                    android:defaultFocusHighlightEnabled="false"
+                    android:elevation="10dp"
+                    android:focusable="true"
+                    android:outlineAmbientShadowColor="#403B7CFF"
+                    android:outlineSpotShadowColor="#993B7CFF"
+                    android:stateListAnimator="@null"
+                    android:text="保存"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

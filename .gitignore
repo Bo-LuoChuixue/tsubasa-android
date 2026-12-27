@@ -1,0 +1,25 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Built engine binding (rebuild with scripts/build-engine.sh)
+app/libs/
+
+# tsubasa source checkout used for local builds
+tsubasa-src/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin incremental cache
+.kotlin/
+
+# Release artifacts are attached to GitHub Releases, not committed
+dist/*.apk
