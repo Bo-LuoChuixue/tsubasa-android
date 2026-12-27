@@ -68,7 +68,7 @@ jobs:
             -androidapi 26 \
             -javapkg com.tsubasa \
             -ldflags "-X github.com/AFK-in-RL/tsubasa/version.Version=${TSUBASA_VERSION}" \
-            -o app/libs/tsubasa.aar \
+            -o ../app/libs/tsubasa.aar \
             ./mobile
         working-directory: tsubasa-src
 
