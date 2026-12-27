@@ -1,3 +1,5 @@
+import java.util.Base64
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -24,7 +26,7 @@ android {
             val decoded = rootProject.layout.buildDirectory.file("tsubasa-release.jks").get().asFile
             if (b64.exists()) {
                 decoded.parentFile.mkdirs()
-                decoded.writeBytes(java.util.Base64.getDecoder().decode(b64.readText().trim()))
+                decoded.writeBytes(Base64.getDecoder().decode(b64.readText().trim()))
             }
             storeFile = if (decoded.exists()) decoded else rootProject.file("keystore/tsubasa-release.jks")
             storePassword = System.getenv("TSUBASA_STORE_PASSWORD") ?: "tsubasa2026"
