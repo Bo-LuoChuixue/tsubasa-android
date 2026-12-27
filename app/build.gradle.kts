@@ -18,8 +18,15 @@ android {
 
     signingConfigs {
         create("release") {
-            val ks = rootProject.file("keystore/tsubasa-release.jks")
-            storeFile = ks
+            // The keystore is stored as base64 text so it survives API-based
+            // pushes and git transfers intact; decoded into build/ at configure time.
+            val b64 = rootProject.file("keystore/tsubasa-release.jks.b64")
+            val decoded = rootProject.layout.buildDirectory.file("tsubasa-release.jks").get().asFile
+            if (b64.exists()) {
+                decoded.parentFile.mkdirs()
+                decoded.writeBytes(java.util.Base64.getDecoder().decode(b64.readText().trim()))
+            }
+            storeFile = if (decoded.exists()) decoded else rootProject.file("keystore/tsubasa-release.jks")
             storePassword = System.getenv("TSUBASA_STORE_PASSWORD") ?: "tsubasa2026"
             keyAlias = System.getenv("TSUBASA_KEY_ALIAS") ?: "tsubasa"
             keyPassword = System.getenv("TSUBASA_KEY_PASSWORD") ?: "tsubasa2026"

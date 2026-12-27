@@ -55,7 +55,7 @@ Android 非 root 环境无法创建原始套接字，因此 `-transport` 固定�
    → PackageInstaller 会话安装（首次需在系统设置允许“安装未知应用”）
 ```
 
-- 默认更新源：`https://github.com/AFK-in-RL/tsubasa-android/releases/latest/download/update.json`（可在 配置 → 软件更新 修改）。
+- 默认更新源：`https://github.com/Bo-LuoChuixue/tsubasa-android/releases/latest/download/update.json`（可在 配置 → 软件更新 修改）。
 - `update.json` 格式：
 
 ```json
@@ -71,7 +71,7 @@ Android 非 root 环境无法创建原始套接字，因此 `-transport` 固定�
 ```
 
 - 也直接支持 GitHub `releases/latest` API 返回：取 `tag_name` 作为版本、第一个 `.apk` 资产作为下载地址、`digest` 字段作为 SHA-256。
-- **签名一致性**：所有版本必须用同一签名。工程内置了演示用 release 密钥 `keystore/tsubasa-release.jks`（store/key 密码 `tsubasa2026`，别名 `tsubasa`），本地与 CI 默认使用它，保证“装得上、盖得住”。正式分发请替换为自己的密钥，并在 CI 里用 Secrets（`TSUBASA_STORE_PASSWORD` / `TSUBASA_KEY_ALIAS` / `TSUBASA_KEY_PASSWORD`）注入，同时保持 `versionCode` 单调递增。
+- **签名一致性**：所有版本必须用同一签名。工程内置了演示用 release 密钥 `keystore/tsubasa-release.jks.b64`（base64 文本，构建时自动解码到 `build/tsubasa-release.jks`；store/key 密码 `tsubasa2026`，别名 `tsubasa`），本地与 CI 默认使用它，保证“装得上、盖得住”。正式分发请替换成自己的密钥，并在 CI 里用 Secrets（`TSUBASA_STORE_PASSWORD` / `TSUBASA_KEY_ALIAS` / `TSUBASA_KEY_PASSWORD`）注入，同时保持 `versionCode` 单调递增。
 - 发版：`git tag v1.0.1 && git push origin v1.0.1`，工作流会自动编译引擎 AAR、打 release APK、生成 `update.json` 并发布 Release。
 
 ## 目录结构
@@ -98,13 +98,13 @@ tsubasa-android/
 ├── scripts/
 │   ├── apply-engine.sh           把 engine/ 补丁应用到 tsubasa v312.25 源码
 │   └── build-engine.sh           用 gomobile 编译 app/libs/tsubasa.aar
-├── keystore/tsubasa-release.jks  演示用签名密钥（请替换）
+├── keystore/tsubasa-release.jks.b64  演示用签名密钥（base64 文本，请替换）
 └── .github/workflows/android.yml 自动构建 + 发布 + update.json
 ```
 
 ## 本地构建
 
-需要：Go 1.27.5+、JDK 17、Android SDK（platform 34、build-tools 34.0.0）、NDK 26.3.11579264、Gradle 8.7（用 `./gradlew` 会自动下载）。
+需要：Go 1.27.5+、JDK 17、Android SDK（platform 34、build-tools 34.0.0）、NDK 26.3.11579264、Gradle 8.7。
 
 ```bash
 # 1. 取上游 312.25 源码
@@ -125,7 +125,7 @@ gomobile init
    -o ../app/libs/tsubasa.aar ./mobile)
 
 # 4. 打包
-./gradlew assembleRelease
+gradle --no-daemon assembleRelease
 # 产物：app/build/outputs/apk/release/app-release.apk
 ```
 

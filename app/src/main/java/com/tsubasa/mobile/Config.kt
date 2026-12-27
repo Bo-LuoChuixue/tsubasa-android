@@ -157,7 +157,7 @@ object ConfigStore {
      * or change it in 配置 → 软件更新.
      */
     const val DEFAULT_UPDATE_URL =
-        "https://github.com/AFK-in-RL/tsubasa-android/releases/latest/download/update.json"
+        "https://github.com/Bo-LuoChuixue/tsubasa-android/releases/latest/download/update.json"
 
     private fun prefs(ctx: Context) = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
