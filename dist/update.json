@@ -1,9 +1,9 @@
 {
   "versionCode": 10001,
   "versionName": "1.0.1",
-  "url": "https://github.com/<owner>/<repo>/releases/download/v1.0.1/tsubasa-android-1.0.1.apk",
-  "sha256": "a918e888641a8bc36027459f763b21694d28cf136f9575ce440d0c362277a75c",
-  "size": 38954129,
-  "notes": "液态玻璃界面（动态极光背景 / 折射磨砂玻璃卡片 / 胶囊按钮 / 自定义开关），引擎 312.25",
+  "url": "https://github.com/Bo-LuoChuixue/tsubasa-android/releases/download/v1.0.1/tsubasa-android-1.0.1.apk",
+  "sha256": "40dc77ad9de0996857b21e44a9b884c3c679f7a3a15efa645ade000d61c9a43a",
+  "size": 28439581,
+  "notes": "Tsubasa 安卓版 1.0.1（引擎 312.25）",
   "engine": "312.25"
 }
